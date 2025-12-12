@@ -1,5 +1,5 @@
-import { Workflow } from "@/types/workflowTypes.js";
-import db from "@/db/sqlite.js";
+import { Workflow } from "../types/workflowTypes";
+import db from "../db/sqlite";
 
 export async function runWorkflow(workflow: Workflow) {
   let logs: string[] = [];

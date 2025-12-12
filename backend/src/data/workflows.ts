@@ -1,4 +1,4 @@
-import { Workflow } from "@/types/workflowTypes";
+import { Workflow } from "../types/workflowTypes";
 
 export const workflows: Workflow[] = [
   {

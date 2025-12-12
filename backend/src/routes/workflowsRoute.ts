@@ -1,7 +1,7 @@
 import { Router } from "express";
-import { workflows } from "@/data/workflows";
-import { runWorkflow } from "@/workflows/workflowEngine";
-import db from "@/db/sqlite";
+import { workflows } from "../data/workflows";
+import { runWorkflow } from "../workflows/workflowEngine";
+import db from "../db/sqlite";
 
 const workflowRouter = Router();
 

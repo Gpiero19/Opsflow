@@ -5,11 +5,6 @@
     "moduleResolution": "node",
     "rootDir": "./src",
     "outDir": "./dist",
-    "baseUrl": "./src",
-    "paths": {
-        "@/*": ["./*"]
-    },
-
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
 

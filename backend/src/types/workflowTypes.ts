@@ -1,4 +1,3 @@
-// src/types/workflowTypes.ts
 export interface WorkflowStep {
   name: string;
   run: () => Promise<string>;
